@@ -1,0 +1,6 @@
+@ProdutosKS_HostAddress = http://localhost:5218
+
+GET {{ProdutosKS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
