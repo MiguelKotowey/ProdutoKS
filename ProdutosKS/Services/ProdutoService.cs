@@ -16,7 +16,7 @@ namespace ProdutosKS.Services
 
         public async Task<List<ProdutoDto>> GetAll()
         {
-            return await _context.Produtos.Select(p => new ProdutoDto
+            return await _context.Produto.Select(p => new ProdutoDto
             {
                 Id = p.Id,
                 Nome = p.Nome,
@@ -33,7 +33,7 @@ namespace ProdutosKS.Services
 
         public async Task<ProdutoDto?> GetById(int id)
         {
-            var produto = await _context.Produtos.FindAsync(id);
+            var produto = await _context.Produto.FindAsync(id);
             if (produto == null) return null;
 
             return new ProdutoDto
@@ -66,7 +66,7 @@ namespace ProdutosKS.Services
                 PrecoSugerido = produtoDto.PrecoSugerido
             };
 
-            _context.Produtos.Add(produto);
+            _context.Produto.Add(produto);
             await _context.SaveChangesAsync();
 
             return new ProdutoDto
@@ -86,7 +86,7 @@ namespace ProdutosKS.Services
 
         public async Task<ProdutoDto?> Update(int id, AtualizaProdutoDto atualizaProdutoDto)
         {
-            var produto = await _context.Produtos.FindAsync(id);
+            var produto = await _context.Produto.FindAsync(id);
             if (produto == null) return null;
 
             produto.DataAlteracao = DateTime.Now;
@@ -117,10 +117,10 @@ namespace ProdutosKS.Services
 
         public async Task<bool> Delete(int id)
         {
-            var produto = await _context.Produtos.FindAsync(id);
+            var produto = await _context.Produto.FindAsync(id);
             if (produto == null) return false;
 
-            _context.Produtos.Remove(produto);
+            _context.Produto.Remove(produto);
             await _context.SaveChangesAsync();
             return true;
         }
