@@ -1,6 +1,6 @@
 ﻿namespace ProdutosKS.DTOs
 {
-    public class AlteraProdutoDto
+    public class AtualizaProdutoDto
     {
         public string Nome { get; set; } = string.Empty;
         public string Descricao { get; set; } = string.Empty;

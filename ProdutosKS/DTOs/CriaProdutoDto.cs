@@ -11,6 +11,7 @@
         public string Categoria { get; set; } = string.Empty;
         public string Fornecedor { get; set; } = string.Empty;
         public DateTime DataAlteracao { get; set; } = DateTime.UtcNow;
+        public DateTime DataCriacao { get; set; } = DateTime.UtcNow;
 
     }
 }
