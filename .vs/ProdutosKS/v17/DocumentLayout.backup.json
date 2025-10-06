@@ -1,7 +1,32 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|c:\\users\\kotowey\\source\\repos\\produtosks\\produtosks\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AF75DE-2524-4439-AB89-59EA5691439F}|ProdutosKS\\ProdutosKS.csproj|solutionrelative:produtosks\\services\\iprodutoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +34,84 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Models\\Produto.cs",
+              "RelativeToolTip": "ProdutosKS\\Models\\Produto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB4AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:38:08.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProdutosKS\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T03:59:50.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Program.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Program.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Program.cs",
+              "RelativeToolTip": "ProdutosKS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T03:55:56.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "ProdutosKS\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T03:46:48.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "ProdutosKS\\Services\\ProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T03:29:39.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Services\\IProdutoService.cs",
+              "RelativeDocumentMoniker": "ProdutosKS\\Services\\IProdutoService.cs",
+              "ToolTip": "C:\\Users\\Kotowey\\source\\repos\\ProdutosKS\\ProdutosKS\\Services\\IProdutoService.cs",
+              "RelativeToolTip": "ProdutosKS\\Services\\IProdutoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T03:26:13.512Z"
             }
           ]
         }
